@@ -1,5 +1,14 @@
 # Changelog
 
+## [4.9.5](https://github.com/cloudquery/filetypes/compare/v4.9.4...v4.9.5) (2027-01-01)
+
+
+### Bug Fixes
+
+* **deps:** Update go module directive to v1.27.4 ([#811](https://github.com/cloudquery/filetypes/issues/811)) ([3b27f3a](https://github.com/cloudquery/filetypes/commit/3b27f3a79967f98b99ce632207a17c9b1fea774a))
+* **deps:** Update module github.com/cloudquery/plugin-sdk/v4 to v4.100.3 ([#813](https://github.com/cloudquery/filetypes/issues/813)) ([912d597](https://github.com/cloudquery/filetypes/commit/912d597841def47fcd9559b7a9eef67787d07eeb))
+* **deps:** Update module github.com/cloudquery/plugin-sdk/v4 to v4.100.4 ([#814](https://github.com/cloudquery/filetypes/issues/814)) ([b776d79](https://github.com/cloudquery/filetypes/commit/b776d7992b7a7338a4f278bfe143788d806cdc23))
+
 ## [4.9.4](https://github.com/cloudquery/filetypes/compare/v4.9.3...v4.9.4) (2026-11-26)
 
 
